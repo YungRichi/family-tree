@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /family-tree/api/
+Sitemap: https://yungrichi.github.io/family-tree/sitemap.xml

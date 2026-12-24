@@ -1,0 +1,402 @@
+0 HEAD
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 SOUR GENE_ARCHIVE
+2 NAME gene-archive
+1 DATE 24 DEC 2026
+1 SUBM @SUBM1@
+1 NOTE Семейный архив
+0 @I1@ INDI
+1 NAME Иван Игоревич /Краснов/
+2 GIVN Иван Игоревич
+2 SURN Краснов
+1 SEX M
+1 FAMS @F1@
+1 FAMC @F2@
+0 @I2@ INDI
+1 NAME Мария Сергеевна /Краснова/
+2 GIVN Мария Сергеевна
+2 SURN Краснова
+1 SEX F
+1 FAMS @F1@
+1 FAMC @F5@
+0 @I3@ INDI
+1 NAME Игорь Вениаминович /Краснов/
+2 GIVN Игорь Вениаминович
+2 SURN Краснов
+1 SEX M
+1 FAMS @F2@
+1 FAMC @F3@
+0 @I4@ INDI
+1 NAME Татьяна Валерьевна /Краснова/
+2 GIVN Татьяна Валерьевна
+2 SURN Краснова
+1 SEX F
+1 FAMS @F2@
+1 FAMC @F4@
+0 @I5@ INDI
+1 NAME Вениамин Павлович /Краснов/
+2 GIVN Вениамин Павлович
+2 SURN Краснов
+1 SEX M
+1 FAMS @F3@
+1 FAMC @F18@
+0 @I6@ INDI
+1 NAME Лидия Александровна /Краснова (Соснина)/
+2 GIVN Лидия Александровна
+2 SURN Краснова (Соснина)
+1 SEX F
+1 FAMS @F3@
+1 FAMS @F10@
+1 FAMC @F16@
+0 @I7@ INDI
+1 NAME Валерий Михайлович /Прокуров/
+2 GIVN Валерий Михайлович
+2 SURN Прокуров
+1 SEX M
+1 FAMS @F4@
+1 FAMC @F21@
+0 @I8@ INDI
+1 NAME Ирина Константиновна /Прокурова (Степанцова)/
+2 GIVN Ирина Константиновна
+2 SURN Прокурова (Степанцова)
+1 SEX F
+1 FAMS @F4@
+1 FAMC @F17@
+0 @I9@ INDI
+1 NAME Екатерина Александровна /Матыцина/
+2 GIVN Екатерина Александровна
+2 SURN Матыцина
+1 SEX F
+1 FAMS @F5@
+1 FAMC @F6@
+0 @I10@ INDI
+1 NAME Сергей Иванович /Матыцин/
+2 GIVN Сергей Иванович
+2 SURN Матыцин
+1 SEX M
+1 FAMS @F5@
+1 FAMC @F19@
+0 @I11@ INDI
+1 NAME Александр Сергеевич /Матыцин/
+2 GIVN Александр Сергеевич
+2 SURN Матыцин
+1 SEX M
+1 FAMC @F5@
+0 @I12@ INDI
+1 NAME Александр Анатольевич /Бахвалов/
+2 GIVN Александр Анатольевич
+2 SURN Бахвалов
+1 SEX M
+1 FAMS @F6@
+1 FAMC @F20@
+0 @I13@ INDI
+1 NAME Галина Викторовна /Бахвалова/
+2 GIVN Галина Викторовна
+2 SURN Бахвалова
+1 SEX F
+1 FAMS @F6@
+1 FAMC @F7@
+0 @I14@ INDI
+1 NAME Татьяна Викторовна /Чичева/
+2 GIVN Татьяна Викторовна
+2 SURN Чичева
+1 SEX F
+1 FAMC @F7@
+0 @I15@ INDI
+1 NAME Вячеслав Валерьевич /Прокуров/
+2 GIVN Вячеслав Валерьевич
+2 SURN Прокуров
+1 SEX M
+1 FAMS @F8@
+1 FAMC @F4@
+0 @I16@ INDI
+1 NAME Светлана Владимировна /Прокурова/
+2 GIVN Светлана Владимировна
+2 SURN Прокурова
+1 SEX F
+1 FAMS @F8@
+0 @I17@ INDI
+1 NAME Никита Вячеславович /Прокуров/
+2 GIVN Никита Вячеславович
+2 SURN Прокуров
+1 SEX M
+1 FAMC @F8@
+0 @I18@ INDI
+1 NAME Алексей Александрович /Бахвалов/
+2 GIVN Алексей Александрович
+2 SURN Бахвалов
+1 SEX M
+1 FAMS @F9@
+1 FAMC @F6@
+0 @I19@ INDI
+1 NAME Дмитрий Алексеевич /Бахвалов/
+2 GIVN Дмитрий Алексеевич
+2 SURN Бахвалов
+1 SEX M
+1 FAMC @F9@
+0 @I20@ INDI
+1 NAME Виктор /Чичев/
+2 GIVN Виктор
+2 SURN Чичев
+1 SEX M
+1 FAMS @F7@
+0 @I31@ INDI
+1 NAME Александра Анатольевна /Чичева/
+2 GIVN Александра Анатольевна
+2 SURN Чичева
+1 SEX F
+1 FAMS @F7@
+0 @I32@ INDI
+1 NAME Наталья Станиславовна /Лощинина/
+2 GIVN Наталья Станиславовна
+2 SURN Лощинина
+1 SEX F
+1 FAMS @F11@
+1 FAMC @F10@
+0 @I33@ INDI
+1 NAME Виктор Владимирович /Лощинин/
+2 GIVN Виктор Владимирович
+2 SURN Лощинин
+1 SEX M
+1 FAMS @F11@
+0 @I34@ INDI
+1 NAME Александр Викторович /Лощинин/
+2 GIVN Александр Викторович
+2 SURN Лощинин
+1 SEX M
+1 FAMS @F12@
+1 FAMC @F11@
+0 @I35@ INDI
+1 NAME Алена /Лощинина/
+2 GIVN Алена
+2 SURN Лощинина
+1 SEX F
+1 FAMS @F12@
+0 @I36@ INDI
+1 NAME Анна Александровна /Лощинина/
+2 GIVN Анна Александровна
+2 SURN Лощинина
+1 SEX F
+1 FAMC @F12@
+0 @I37@ INDI
+1 NAME Елизавета Александровна /Лощинина/
+2 GIVN Елизавета Александровна
+2 SURN Лощинина
+1 SEX F
+1 FAMC @F12@
+0 @I38@ INDI
+1 NAME Валентина Александровна /Краснова (Соснина)/
+2 GIVN Валентина Александровна
+2 SURN Краснова (Соснина)
+1 SEX F
+1 FAMS @F15@
+1 FAMC @F16@
+0 @I39@ INDI
+1 NAME Ирина Павловна /Краснова/
+2 GIVN Ирина Павловна
+2 SURN Краснова
+1 SEX F
+1 FAMC @F18@
+0 @I40@ INDI
+1 NAME Валентина Павловна /Краснова/
+2 GIVN Валентина Павловна
+2 SURN Краснова
+1 SEX F
+1 FAMC @F18@
+0 @I41@ INDI
+1 NAME /Краснов/
+2 SURN Краснов
+1 SEX M
+1 FAMS @F15@
+0 @I42@ INDI
+1 NAME Александр /Соснин/
+2 GIVN Александр
+2 SURN Соснин
+1 SEX M
+1 FAMS @F16@
+0 @I43@ INDI
+1 NAME Константин /Степанцов/
+2 GIVN Константин
+2 SURN Степанцов
+1 SEX M
+1 FAMS @F17@
+0 @I44@ INDI
+1 NAME Павел Евстафьевич /Краснов/
+2 GIVN Павел Евстафьевич
+2 SURN Краснов
+1 SEX M
+1 FAMS @F18@
+0 @I45@ INDI
+1 NAME Иван /Матыцин/
+2 GIVN Иван
+2 SURN Матыцин
+1 SEX M
+1 FAMS @F19@
+0 @I46@ INDI
+1 NAME Дина Николаевна /Матыцина/
+2 GIVN Дина Николаевна
+2 SURN Матыцина
+1 SEX F
+1 FAMS @F19@
+0 @I47@ INDI
+1 NAME Анатолий /Бахвалов/
+2 GIVN Анатолий
+2 SURN Бахвалов
+1 SEX M
+1 FAMS @F20@
+0 @I48@ INDI
+1 NAME Михаил Максимович /Прокуров/
+2 GIVN Михаил Максимович
+2 SURN Прокуров
+1 SEX M
+1 FAMS @F21@
+0 @I49@ INDI
+1 NAME Мария Яковлева /Прокурова (Каркина)/
+2 GIVN Мария Яковлева
+2 SURN Прокурова (Каркина)
+1 SEX F
+1 FAMS @F21@
+0 @I50@ INDI
+1 NAME Владимир Иванович /Матыцин/
+2 GIVN Владимир Иванович
+2 SURN Матыцин
+1 SEX M
+1 FAMS @F22@
+1 FAMC @F19@
+0 @I51@ INDI
+1 NAME Наталья Анатольевна /Черкасова/
+2 GIVN Наталья Анатольевна
+2 SURN Черкасова
+1 SEX F
+1 FAMS @F22@
+0 @I52@ INDI
+1 NAME Сергей Владимирович /Черкасов/
+2 GIVN Сергей Владимирович
+2 SURN Черкасов
+1 SEX M
+1 FAMS @F23@
+1 FAMC @F22@
+0 @I53@ INDI
+1 NAME Диана Владимировна /Матыцина/
+2 GIVN Диана Владимировна
+2 SURN Матыцина
+1 SEX F
+1 FAMC @F22@
+0 @I54@ INDI
+1 NAME Дарья /Черкасова/
+2 GIVN Дарья
+2 SURN Черкасова
+1 SEX F
+1 FAMS @F23@
+0 @I55@ INDI
+1 NAME Тимофей Сергеевич /Черкасов/
+2 GIVN Тимофей Сергеевич
+2 SURN Черкасов
+1 SEX M
+1 FAMC @F23@
+0 @I56@ INDI
+1 NAME Роза Павловна /Степанцова/
+2 GIVN Роза Павловна
+2 SURN Степанцова
+1 SEX F
+1 FAMS @F17@
+0 @I57@ INDI
+1 NAME Татьяна Степановна /Краснова/
+2 GIVN Татьяна Степановна
+2 SURN Краснова
+1 SEX F
+1 FAMS @F18@
+0 @F1@ FAM
+1 HUSB @I1@
+1 WIFE @I2@
+0 @F2@ FAM
+1 HUSB @I3@
+1 WIFE @I4@
+1 CHIL @I1@
+0 @F3@ FAM
+1 HUSB @I5@
+1 WIFE @I6@
+1 CHIL @I3@
+0 @F4@ FAM
+1 HUSB @I7@
+1 WIFE @I8@
+1 CHIL @I4@
+1 CHIL @I15@
+0 @F5@ FAM
+1 HUSB @I10@
+1 WIFE @I9@
+1 CHIL @I2@
+1 CHIL @I11@
+0 @F6@ FAM
+1 HUSB @I12@
+1 WIFE @I13@
+1 CHIL @I9@
+1 CHIL @I18@
+0 @F7@ FAM
+1 HUSB @I20@
+1 WIFE @I31@
+1 CHIL @I13@
+1 CHIL @I14@
+0 @F8@ FAM
+1 HUSB @I15@
+1 WIFE @I16@
+1 CHIL @I17@
+0 @F9@ FAM
+1 HUSB @I18@
+1 CHIL @I19@
+0 @F10@ FAM
+1 WIFE @I6@
+1 CHIL @I32@
+0 @F11@ FAM
+1 HUSB @I33@
+1 WIFE @I32@
+1 CHIL @I34@
+0 @F12@ FAM
+1 HUSB @I34@
+1 WIFE @I35@
+1 CHIL @I36@
+1 CHIL @I37@
+0 @F15@ FAM
+1 HUSB @I41@
+1 WIFE @I38@
+0 @F16@ FAM
+1 HUSB @I42@
+1 CHIL @I6@
+1 CHIL @I38@
+0 @F17@ FAM
+1 HUSB @I43@
+1 WIFE @I56@
+1 CHIL @I8@
+0 @F18@ FAM
+1 HUSB @I44@
+1 WIFE @I57@
+1 CHIL @I5@
+1 CHIL @I39@
+1 CHIL @I40@
+0 @F19@ FAM
+1 HUSB @I45@
+1 WIFE @I46@
+1 CHIL @I10@
+1 CHIL @I50@
+0 @F20@ FAM
+1 HUSB @I47@
+1 CHIL @I12@
+0 @F21@ FAM
+1 HUSB @I48@
+1 WIFE @I49@
+1 CHIL @I7@
+0 @F22@ FAM
+1 HUSB @I50@
+1 WIFE @I51@
+1 CHIL @I52@
+1 CHIL @I53@
+0 @F23@ FAM
+1 HUSB @I52@
+1 WIFE @I54@
+1 CHIL @I55@
+0 @SUBM1@ SUBM
+1 NAME Семейный архив
+0 TRLR
