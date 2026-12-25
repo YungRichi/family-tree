@@ -309,6 +309,24 @@
 2 SURN Краснова
 1 SEX F
 1 FAMS @F18@
+0 @I58@ INDI
+1 NAME Лариса Константиновна /Степанцова/
+2 GIVN Лариса Константиновна
+2 SURN Степанцова
+1 SEX F
+1 FAMS @F24@
+1 FAMC @F17@
+0 @I59@ INDI
+1 NAME Александр
+2 GIVN Александр
+1 SEX M
+1 FAMS @F25@
+1 FAMC @F24@
+0 @I60@ INDI
+1 NAME Анна
+2 GIVN Анна
+1 SEX F
+1 FAMS @F25@
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I2@
@@ -370,6 +388,7 @@
 1 HUSB @I43@
 1 WIFE @I56@
 1 CHIL @I8@
+1 CHIL @I58@
 0 @F18@ FAM
 1 HUSB @I44@
 1 WIFE @I57@
@@ -397,6 +416,12 @@
 1 HUSB @I52@
 1 WIFE @I54@
 1 CHIL @I55@
+0 @F24@ FAM
+1 WIFE @I58@
+1 CHIL @I59@
+0 @F25@ FAM
+1 HUSB @I59@
+1 WIFE @I60@
 0 @SUBM1@ SUBM
 1 NAME Семейный архив
 0 TRLR
